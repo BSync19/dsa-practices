@@ -1,3 +1,7 @@
+"""This game is purely based on simple logic the computer get his freedom to choose while player can choose 
+any and make sure to play and give me product this is my first game... Thank you
+"""
+
 import random
 print("Rock Paper and scissors\n Welcome to Rock Paper and Scissors...")
 player_name = input("Enter your name Player1: ")
